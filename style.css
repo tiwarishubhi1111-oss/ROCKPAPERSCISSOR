@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+h1{
+    text-align: center;
+    background-color: rgb(17, 57, 44);
+    color: rgb(187, 247, 227);
+    line-height: 16vh;
+    height: 16vh;
+}
+.oo{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    height: 20em;
+    width: 20em;
+    border-radius: 50%;
+}
+.o{
+    height: 15em;
+    width: 15em;
+    border-radius: 50%;
+}
+.oo:hover{
+    cursor: pointer;
+    background-color: black;
+}
+p:hover{
+    cursor: pointer;
+    background-color: rgb(242, 119, 119);
+}
+.game{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.score{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 5em;
+}
+p{
+    display: flex;
+    justify-content: center;
+    font-size:2em;
+    height: 2em;
+    line-height: 2em;
+    width: 3em;
+}
+#us{
+    font-size: 5em;
+}
+#cs{
+    font-size: 5em;
+}
